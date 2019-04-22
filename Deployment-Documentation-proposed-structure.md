@@ -1,9 +1,14 @@
 Proposed organization for the Deployment documentation (https://govready-q.readthedocs.io/en/latest/Deploy.html). This is related to issue #581.
 
-## Documentation Page Categories
+# Documentation Page Categories
 
 (note: this is not written in the form of page titles, currently. most of the bulleted items are more of a description than a page title)
 
+## About GovReady-Q
+(Previously "What You Most Need to Know About GovReady-Q)
+
+## Installation and Deployment
+* Overview
 * Docker, this is all-in-one. (keep this fairly complete, as it currently is, because having an easy-to-follow quickstart is valuable)
 * Installing without Docker, OS-specific. (link to other pages for post-installation config, or optional software like DB, etc.)
   * Software Requirements (all OSes)
@@ -22,7 +27,17 @@ Proposed organization for the Deployment documentation (https://govready-q.readt
 * Environment Settings (existing page) 
 * Applying Custom Organization Branding (existing page)
 
-## Additional issues to address
+## Permissions
+
+## Authoring Compliance Apps
+
+## Automation API
+
+## Data Design Guide
+
+## Testing
+
+# Additional issues to address
 
 Software Requirements page should list in separate sections for software which is: mandatory-for-install (e.g., python3), mandatory-for-full-functionality (e.g., wkhtmltopdf), or optional depending-on-needs (e.g., mysql).
 
