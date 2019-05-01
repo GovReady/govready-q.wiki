@@ -1,26 +1,27 @@
-Rough estimate of when tasks in the the documentation review project are likely to be done:
+Rough estimate of when tasks in the the documentation review project are likely to be done, in the form of a pull request:
 
-- Issue #581 (review and main revamp of install docs) done around Monday (April 29)
-- Issue #607 (list of all environment.json keys) done around Monday (April 29) (helps with #581, regardless of priority)
-- Issue #583 (document required libraries per-OS) done around Thursday (May 2)
-- other issues not yet given an estimated date
-- Issue #606 anticipated after most other tasks
+## May 2 (Thursday)
+- Central documentation of keys from `local/environment.json` [issue #607]
+- Review and documentation of libraries needed, per-OS (Centos and Ubuntu currently). [issue #583]
+- (maybe) Patch up rough edges from recent documentation reorg into by-OS, by-task, and such. [to close out issue #581)]
 
-### Issues that are easy to slot in
-Ethan can slot these in easily, and they should be quick to tackle. Can likely be finished either around Thursday April 2, or else the following Monday/Tuesday
-- #590 (environment.json creation on initial launch)
-- #589 (localhost:80 is an odd default)
-- #579 (post-install checker script and report; similar to #580, in the "longer" group, but the system will be in a more-consistent state after installation than it would be before installation)
+## May 7 (Tuesday)
+- (if not done already) Patch up rough edges from recent documentation reorg into by-OS, by-task, and such. [to close out issue #581)]
+- make bootstrapping an environment.json file a little easier, for (e.g.) users working on a server without great copy-paste support in their SSH client. [issue #590]
+- Early version of a post-install checker script. [issue #579]
 
-### Issues that may take longer
-- #582 (automated tests for install process; this is bit open-ended, so would benefit from being broken into smaller tasks)
-- #580 (pre-install prereq checker script; similarly, this would benefit from a firmer scope)
+## May 13 (Monday)
+- Confirm whether inbound mail handling is supported for non-Mailgun SMTP servers, in order to resolve an inconsistency in the documentation. [issue #609]
+- Better version of a post-install checker script. [issue #579]
+- issue #584, better documentation of setting host config files
+- Docs are likely to have been converted from mixed Markdown/reStructuredText, to just reStructuredText, at this point. Can be done sooner, but it seems prudent to do a bulk-conversion after the rate of updates settles down a little. [issue #606]
 
-### Issues that Ethan might be able to slot in
-- #584 (better documentation of setting host config files)
+## Should be broken down further
+These look feasible to start by May 13, but they have a broad enough scope that it's difficult at present to estimate when they'll be finished.
+- Automated testing for installation process [issue #582]
+- Pre-install checker script [issue #580]
 
-### Issues best handled by others
-Ethan isn't the best choice for these - see the given reason for information on who might be
-- #609 (if someone knows the answer already, then a code dive can be avoided)
-- #423 (Bash 4.0 note on Mac; best handled by someone with Mac experience)
-- #309 (Windows install instructions; best handled by someone with current access to Windows)
+## Absent from this estimate
+These would be best handled by someone with access to the OS in question.
+- Windows deploy instructions [issue #309]
+- Mac instructions on Bash 4.0 [issue #423]
