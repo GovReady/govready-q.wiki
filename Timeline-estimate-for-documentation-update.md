@@ -10,7 +10,7 @@ Rough estimate of when tasks in the the documentation review project are likely 
 - make bootstrapping an environment.json file a little easier, for (e.g.) users working on a server without great copy-paste support in their SSH client. [issue #590]
 - Early version of a post-install checker script. [issue #579]
 
-## May 13 (Monday)
+## June
 - Confirm whether inbound mail handling is supported for non-Mailgun SMTP servers, in order to resolve an inconsistency in the documentation. [issue #609]
 - Better version of a post-install checker script. [issue #579]
 - issue #584, better documentation of setting host config files
